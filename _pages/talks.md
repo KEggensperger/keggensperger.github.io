@@ -7,6 +7,8 @@ author_profile: true
 ---
 ### 2026
 
+  * 2026 · *Tutorial* [ELLIS Unconference](https://ellis-unconference.github.io) in Paris, France: "Amortized Probabilistic ML: How Neural Processes, Simulation-Based Inference and Tabular Foundation Models Are the Same Thing" (w/ Luigi Acerbi, Herilalaina Rakotoarison and Julia Linhart)
+  * 2026 · *Invited Talk*, [AXIOM workshop@NeurIPS](https://axiom-neurips2026.github.io/) in Paris, France: "Efficiency in Tabular Foundation Models" 
   * 2026 · *Invited Talk*, [PhoenixD Kolloquium](https://www.phoenixd.uni-hannover.de/phoenixd-kolloquium) at Leibniz University Hannover, Germany: "From AutoML to Foundation Models (and back?)"
   * 2026 · *Invited Talk*, [Foundation Models for Structured Data Workshop](https://icml-structured-fm-workshop.github.io/) at ICML, Seoul, South Korea: "Understanding and Adapting Tabular Foundation Models"
   * 2026 · *Invited Talk*, Closing Conference of [SAIL](https://www.sail.nrw/closingconference//), Bielefeld, Germany: "AutoML for Tabular Data"
