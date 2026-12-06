@@ -19,7 +19,7 @@ News
 ====
 
 <ul>
-<li> Dec'26 · 👋 Meet me in Paris. Toegther with Luigi Acerbi, Herilalaina Rakotoarison and Julia Linhart, I will give a Tutorial at the <a href="https://ellis-unconference.github.io">ELLIS Unconference</a> on <a href="https://acerbilab.org/ellis2026-amortized-tutorial/">Amortized Probabilistic ML: How Neural Processes, Simulation-Based Inference and Tabular Foundation Models Are the Same Thing</a>. Also, I will give a short vision talk at the <a href="https://axiom-neurips2026.github.io/">AXIOM workshop</a>@NeurIPS. 
+<li> Dec'26 · 👋 Meet me in Paris. Toegther with Luigi Acerbi, Herilalaina Rakotoarison and Julia Linhart, I will give a tutorial at the <a href="https://ellis-unconference.github.io">ELLIS Unconference</a> on <a href="https://acerbilab.org/ellis2026-amortized-tutorial/">Amortized Probabilistic ML: How Neural Processes, Simulation-Based Inference and Tabular Foundation Models Are the Same Thing</a>. Also, I will give an invited vision talk at the <a href="https://axiom-neurips2026.github.io/">AXIOM@NeurIPS workshop</a>. 
 Amortized Probabilistic ML: How Neural Processes, Simulation-Based Inference and Tabular Foundation Models Are the Same Thing </li>
 <li> Oct'26 · 👋 Meet us at the inaugural ELLIS NRW event in Bonn/Siegburg. </li>    
 <li> Sep'26 · 👋 Meet us at AutoML. We're presenting <a href="https://openreview.net/forum?id=IgpWPDN8lP">TACTICL: Task-Aware Compression of Tabular ICL Models</a>, accepted at the main track. </li>
